@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Кедр — демонстрационный лендинг студии модульных домов. Модели, этапы работ и расчёт проекта.">
+  <meta name="theme-color" content="#f6f4ed">
+  <title>Кедр — модульные дома</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="wrap header">
+    <a class="wordmark" href="#top" aria-label="Кедр, главная"><span class="mark" aria-hidden="true"></span> КЕДР<span class="wordmark-caption">МОДУЛЬНЫЕ ДОМА</span></a>
+    <nav aria-label="Разделы сайта">
+      <a href="#models">Модели</a><a href="#process">Как строим</a><a href="#faq">Вопросы</a>
+    </nav>
+    <a class="button outlined header-action" href="#contact">Рассчитать проект <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="main-title">
+      <img class="hero-photo" src="assets/cabin.webp" alt="" fetchpriority="high" width="1599" height="900">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> Московская область</p>
+        <h1 id="main-title">Ближе<br>к природе</h1>
+        <p>Модульные дома площадью от 24 до 62 м² с доставкой и монтажом.</p>
+        <a class="button warm" href="#models">Посмотреть модели <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section id="models" class="wrap section" aria-labelledby="models-title">
+      <div class="section-head">
+        <div><p class="eyebrow dark">Коллекция домов</p><h2 id="models-title">Выберите свой размер</h2></div>
+        <p>От компактного дома для выходных до семейного проекта с террасой.</p>
+      </div>
+      <div class="model-grid">
+        <article class="model">
+          <div class="model-photo one" role="img" aria-label="Компактный тёмный модульный дом"></div>
+          <div class="model-body"><div><h3>Лес 24</h3><p>24 м² · студия</p></div><strong>от 2,4 млн ₽</strong></div>
+          <a data-model="Лес 24" class="text-link" href="#contact">Рассчитать эту модель <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="model">
+          <div class="model-photo two" role="img" aria-label="Деревянный дом с панорамными окнами"></div>
+          <div class="model-body"><div><h3>Поляна 42</h3><p>42 м² · 1 спальня</p></div><strong>от 3,8 млн ₽</strong></div>
+          <a data-model="Поляна 42" class="text-link" href="#contact">Рассчитать эту модель <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="model">
+          <div class="model-photo three" role="img" aria-label="Семейный модульный дом с террасой"></div>
+          <div class="model-body"><div><h3>Горизонт 62</h3><p>62 м² · 2 спальни</p></div><strong>от 5,6 млн ₽</strong></div>
+          <a data-model="Горизонт 62" class="text-link" href="#contact">Рассчитать эту модель <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+    <section id="process" class="band">
+      <div class="wrap section">
+        <div class="section-head">
+          <div><p class="eyebrow dark">Как строим</p><h2>От участка до ключей</h2></div>
+        </div>
+        <ol class="steps">
+          <li><h3>Обсуждаем участок</h3><p>Уточняем подъезд, условия монтажа и расположение дома.</p></li>
+          <li><h3>Согласуем проект</h3><p>Подбираем планировку, отделку и составляем смету.</p></li>
+          <li><h3>Монтируем дом</h3><p>Доставляем готовые модули, собираем их и проверяем инженерные системы.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section id="faq" class="wrap section faq">
+      <h2>Частые вопросы</h2>
+      <div>
+        <details><summary>Что входит в базовую комплектацию?</summary><p>Каркас, утепление, окна, внутренняя и наружная отделка. Фундамент, доставку и подключение сетей рассчитываем под участок.</p></details>
+        <details><summary>Можно ли изменить планировку?</summary><p>Да, в пределах конструкции модуля. Изменения обсуждаются до расчёта сметы.</p></details>
+        <details><summary>Подходит ли дом для зимы?</summary><p>Предусмотрены утепление и отопление. Комплектацию подбирают с учётом климата и режима использования дома.</p></details>
+      </div>
+    </section>
+    <section id="contact" class="wrap section contact">
+      <div><p class="eyebrow">Расчёт проекта</p><h2>Заявка на расчёт</h2><p>Выберите модель. Для проверки формы можно указать произвольное имя и адрес почты.</p></div>
+      <form id="request-form">
+        <label>Модель<select id="model" name="model"><option value="">Помогите выбрать</option><option>Лес 24</option><option>Поляна 42</option><option>Горизонт 62</option></select></label>
+        <label>Имя<input name="name" autocomplete="given-name" placeholder="Как к вам обращаться" required maxlength="70"></label>
+        <label>Эл. почта<input type="email" name="email" autocomplete="email" placeholder="name@example.com" required maxlength="200"></label>
+        <button class="button warm" type="submit">Проверить заявку</button>
+        <p id="request-status" class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="wordmark" href="#top"><span class="mark" aria-hidden="true"></span> КЕДР</a><span>Учебный проект. Модели и цены демонстрационные.</span></footer>
+</body>
+</html>
